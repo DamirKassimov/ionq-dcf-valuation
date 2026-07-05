@@ -1,0 +1,21 @@
+# AI tooling and local config (private, unrelated to the project)
+.claude/
+.claude-flow/
+.swarm/
+.mcp.json
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets (none exist, kept as a guard)
+.env
+.env.*
